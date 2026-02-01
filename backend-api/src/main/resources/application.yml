@@ -1,0 +1,41 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: frota-tracker
+
+  datasource:
+    # URL de conexão JDBC para PostgreSQL
+    url: jdbc:postgresql://localhost:5432/fleet_management
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    # Controla o comportamento do Hibernate
+    hibernate:
+      ddl-auto: update # Em produção use 'validate', para dev 'update' cria tabelas
+    properties:
+      hibernate:
+        # Importante: O dialeto correto para PostGIS 3+
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true # Formata o SQL no log (opcional)
+
+    # Mostra o SQL no console (útil para debug)
+    show-sql: false
+    open-in-view: false # Boa prática: Desativa a sessão aberta na view (evita N+1 acidental)
+
+logging:
+  level:
+    # Loga as mensagens do nosso simulador
+    com.alysson.frotatracker: INFO
+    # Tira o barulho do Spring
+    org.springframework: INFO
+
+# Configurações JWT
+jwt:
+  # Chave secreta Base64 encoded (256 bits) - Em produção use variável de ambiente!
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+  # Tempo de expiração do token em milissegundos (24 horas)
+  expiration: 86400000

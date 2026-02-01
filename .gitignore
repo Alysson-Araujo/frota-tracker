@@ -1,0 +1,116 @@
+# ===================================
+# FrotaTracker - Fullstack Project
+# .gitignore para Backend (Java/Maven) e Frontend (Angular/Node)
+# ===================================
+
+# ============== BACKEND (Java/Maven) ==============
+
+# Compilados
+backend-api/target/
+backend-api/out/
+backend-api/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+backend-api/.mvn/
+backend-api/mvnw
+backend-api/mvnw.cmd
+
+# Logs
+*.log
+backend-api/logs/
+
+# ============== FRONTEND (Angular/Node) ==============
+
+# Dependências Node
+frontend-app/frota-app/node_modules/
+frontend-app/frota-app/package-lock.json
+
+# Build do Angular
+frontend-app/frota-app/dist/
+frontend-app/frota-app/.angular/
+frontend-app/frota-app/out-tsc/
+
+# Cache e temporários
+frontend-app/frota-app/.cache/
+frontend-app/frota-app/.tmp/
+frontend-app/frota-app/tmp/
+
+# Testes
+frontend-app/frota-app/coverage/
+frontend-app/frota-app/.nyc_output/
+
+# ============== IDEs e Editores ==============
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+backend-api/.idea/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Eclipse
+.project
+.classpath
+.settings/
+backend-api/.project
+backend-api/.classpath
+backend-api/.settings/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ============== Sistema Operacional ==============
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============== Outros ==============
+
+# Variáveis de ambiente (NUNCA commitar senhas!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Chaves e certificados
+*.pem
+*.key
+*.crt
+*.p12
+
+# Backups
+*.bak
+*.swp
+*.swo
+*~
+
+# Arquivos temporários
+*.tmp
+*.temp
